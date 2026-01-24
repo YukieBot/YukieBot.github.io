@@ -13,9 +13,9 @@
           "tagsPath": "/docs/tags",
           "isLast": true,
           "routePriority": -1,
-          "sidebarFilePath": "D:\\Users\\Daniel\\Documents\\orzweb\\YukieBot.github.io\\sidebars.js",
-          "contentPath": "D:\\Users\\Daniel\\Documents\\orzweb\\YukieBot.github.io\\docs",
-          "contentPathLocalized": "D:\\Users\\Daniel\\Documents\\orzweb\\YukieBot.github.io\\i18n\\zh-Hans\\docusaurus-plugin-content-docs\\current",
+          "sidebarFilePath": "D:\\html_sixi\\YukieBot\\YukieBot.github.io\\sidebars.js",
+          "contentPath": "D:\\html_sixi\\YukieBot\\YukieBot.github.io\\docs",
+          "contentPathLocalized": "D:\\html_sixi\\YukieBot\\YukieBot.github.io\\i18n\\zh-Hans\\docusaurus-plugin-content-docs\\current",
           "docs": [
             {
               "unversionedId": "copyright",
@@ -143,7 +143,7 @@
               "unversionedId": "suggestwrong",
               "id": "suggestwrong",
               "title": "推分小助手常见报错",
-              "description": "1. index 0 is out of bounds for axis 0 with size 0",
+              "description": "Orzmic更新3.0后旧算法不再适用于新版，等待适配（c∞ming s∞n）",
               "source": "@site/docs/suggestwrong.md",
               "sourceDirName": ".",
               "slug": "/suggestwrong",

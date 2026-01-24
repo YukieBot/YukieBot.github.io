@@ -10,13 +10,15 @@ sidebar_position: 1
 
 点击链接加入雪绘官方聊天群【雪绘频道闲聊群🔮🐱📚】：https://qm.qq.com/q/DN6F4teSrY
 
-点击链接加入查询专用群1【YukieBot查分群】：https://qm.qq.com/q/VET00w0Y4k
+点击链接加入雪绘查分群1【YukieBot查分群(补档限定)】：https://qm.qq.com/q/scw6NmhySI
+
+点击链接加入雪绘查分群2【YukieBot查分群二群】：https://qm.qq.com/q/yw42Mndveo
 
 Bot开发：[户山兔兔](https://space.bilibili.com/1333478733)/[黑糖](https://space.bilibili.com/441678288)
 
 文档站开发：[户山兔兔](https://space.bilibili.com/1333478733)
 
-Orzmic游戏内数据收集：[思昔（现已退出）](https://space.bilibili.com/518645556)/[牛角面包](https://space.bilibili.com/1372592833)/[Star沐染](https://space.bilibili.com/550984227)/[蓝枫白羽](https://space.bilibili.com/651522136)
+Orzmic游戏内数据收集：[思昔](https://space.bilibili.com/518645556)/[牛角面包](https://space.bilibili.com/1372592833)/[Star沐染](https://space.bilibili.com/550984227)/[蓝枫白羽](https://space.bilibili.com/651522136)
 
 UI制作：[思昔](https://space.bilibili.com/518645556)/[牛角面包](https://space.bilibili.com/1372592833)/[蓝枫白羽](https://space.bilibili.com/651522136)
 

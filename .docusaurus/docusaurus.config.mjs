@@ -28,10 +28,10 @@ export default {
       "classic",
       {
         "docs": {
-          "sidebarPath": "D:\\Users\\Daniel\\Documents\\orzweb\\YukieBot.github.io\\sidebars.js"
+          "sidebarPath": "D:\\html_sixi\\YukieBot\\YukieBot.github.io\\sidebars.js"
         },
         "theme": {
-          "customCss": "D:\\Users\\Daniel\\Documents\\orzweb\\YukieBot.github.io\\src\\css\\custom.css"
+          "customCss": "D:\\html_sixi\\YukieBot\\YukieBot.github.io\\src\\css\\custom.css"
         }
       }
     ]
@@ -110,7 +110,7 @@ export default {
           ]
         }
       ],
-      "copyright": "Copyright © 2023 Orzmic查分团队"
+      "copyright": "Copyright © 2026 Orzmic查分团队"
     },
     "prism": {
       "theme": {
@@ -334,6 +334,13 @@ export default {
       "maxHeadingLevel": 3
     }
   },
+  "scripts": [
+    {
+      "src": "https://static.cloudflareinsights.com/beacon.min.js",
+      "async": true,
+      "data-cf-beacon": "{\"token\": \"e98bea798ef54650888267023399d347\"}"
+    }
+  ],
   "baseUrlIssueBanner": true,
   "onDuplicateRoutes": "warn",
   "staticDirectories": [
@@ -342,7 +349,6 @@ export default {
   "customFields": {},
   "plugins": [],
   "themes": [],
-  "scripts": [],
   "headTags": [],
   "stylesheets": [],
   "clientModules": [],
