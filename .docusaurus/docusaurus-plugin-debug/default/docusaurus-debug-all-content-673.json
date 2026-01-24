@@ -13,9 +13,9 @@
           "tagsPath": "/docs/tags",
           "isLast": true,
           "routePriority": -1,
-          "sidebarFilePath": "D:\\html_sixi\\YukieBot\\YukieBot.github.io\\sidebars.js",
-          "contentPath": "D:\\html_sixi\\YukieBot\\YukieBot.github.io\\docs",
-          "contentPathLocalized": "D:\\html_sixi\\YukieBot\\YukieBot.github.io\\i18n\\zh-Hans\\docusaurus-plugin-content-docs\\current",
+          "sidebarFilePath": "D:\\Users\\Daniel\\Documents\\yukiebot.github.io\\sidebars.js",
+          "contentPath": "D:\\Users\\Daniel\\Documents\\yukiebot.github.io\\docs",
+          "contentPathLocalized": "D:\\Users\\Daniel\\Documents\\yukiebot.github.io\\i18n\\zh-Hans\\docusaurus-plugin-content-docs\\current",
           "docs": [
             {
               "unversionedId": "copyright",

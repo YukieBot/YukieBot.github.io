@@ -28,10 +28,10 @@ export default {
       "classic",
       {
         "docs": {
-          "sidebarPath": "D:\\html_sixi\\YukieBot\\YukieBot.github.io\\sidebars.js"
+          "sidebarPath": "D:\\Users\\Daniel\\Documents\\yukiebot.github.io\\sidebars.js"
         },
         "theme": {
-          "customCss": "D:\\html_sixi\\YukieBot\\YukieBot.github.io\\src\\css\\custom.css"
+          "customCss": "D:\\Users\\Daniel\\Documents\\yukiebot.github.io\\src\\css\\custom.css"
         }
       }
     ]
