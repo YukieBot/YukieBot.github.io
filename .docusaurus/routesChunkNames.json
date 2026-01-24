@@ -1,83 +1,40 @@
 {
-  "/__docusaurus/debug-087": {
-    "__comp": "__comp---theme-debug-config-23-a-2ff",
+  "/docs-d53": {
+    "__comp": "1be78505",
     "__context": {
-      "plugin": "plugin---docusaurus-debug-6-ad-0b8"
-    }
-  },
-  "/__docusaurus/debug/config-c4a": {
-    "__comp": "__comp---theme-debug-config-23-a-2ff",
-    "__context": {
-      "plugin": "plugin---docusaurus-debug-6-ad-0b8"
-    }
-  },
-  "/__docusaurus/debug/content-46e": {
-    "__comp": "__comp---theme-debug-contentba-8-ce7",
-    "__context": {
-      "plugin": "plugin---docusaurus-debug-6-ad-0b8"
+      "plugin": "5ba9827b"
     },
-    "allContent": "allContent---docusaurus-debug-content-246-9aa"
-  },
-  "/__docusaurus/debug/globalData-747": {
-    "__comp": "__comp---theme-debug-global-dataede-0fa",
-    "__context": {
-      "plugin": "plugin---docusaurus-debug-6-ad-0b8"
-    }
-  },
-  "/__docusaurus/debug/metadata-9af": {
-    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
-    "__context": {
-      "plugin": "plugin---docusaurus-debug-6-ad-0b8"
-    }
-  },
-  "/__docusaurus/debug/registry-2c7": {
-    "__comp": "__comp---theme-debug-registry-679-501",
-    "__context": {
-      "plugin": "plugin---docusaurus-debug-6-ad-0b8"
-    }
-  },
-  "/__docusaurus/debug/routes-c3d": {
-    "__comp": "__comp---theme-debug-routes-946-699",
-    "__context": {
-      "plugin": "plugin---docusaurus-debug-6-ad-0b8"
-    }
-  },
-  "/docs-51d": {
-    "__comp": "__comp---theme-doc-page-1-be-9be",
-    "__context": {
-      "plugin": "plugin---docs-824-291"
-    },
-    "versionMetadata": "versionMetadata---docs-935-398"
+    "versionMetadata": "935f2afb"
   },
   "/docs/copyright-dfc": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-copyright-062-b57"
+    "__comp": "17896441",
+    "content": "06225835"
   },
   "/docs/help-781": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-help-494-50e"
+    "__comp": "17896441",
+    "content": "49491008"
   },
   "/docs/intro-aed": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-intro-0-e-3-be1"
+    "__comp": "17896441",
+    "content": "0e384e19"
   },
   "/docs/suggestdiy-0d9": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-suggestdiye-4-f-8e3"
+    "__comp": "17896441",
+    "content": "e4ffbff8"
   },
   "/docs/suggesthelper-8fb": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-suggesthelperfaf-9b0"
+    "__comp": "17896441",
+    "content": "faf0767c"
   },
   "/docs/suggestwrong-d5b": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-suggestwrong-96-e-7da"
+    "__comp": "17896441",
+    "content": "96ee3380"
   },
-  "/-2e2": {
-    "__comp": "__comp---site-src-pages-index-jsc-4-f-f99",
+  "/-e97": {
+    "__comp": "c4f5d8e4",
     "__context": {
-      "plugin": "plugin---91-a-96f"
+      "plugin": "e95e1a54"
     },
-    "config": "config---5-e-9-4f3"
+    "config": "5e9f5e1a"
   }
 }
