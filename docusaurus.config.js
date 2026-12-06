@@ -121,7 +121,11 @@ const config = {
 
               {
                 label: '我们的频道',
-                href: 'https://pd.qq.com/s/dyvq3ldez',
+                href: 'https://pd.qq.com/s/az6p6nc5i',
+              },
+              {
+                label: 'Orzmic存档上传器下载',
+                href: 'https://danieluu.lanzoum.com/b00ctmycyf',
               },
               {
                 label: 'OrzRc导出为csv工具',
