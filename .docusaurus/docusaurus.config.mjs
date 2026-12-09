@@ -7,11 +7,8 @@ export default {
   "title": "雪绘Botの使用文档",
   "tagline": "开始你的Orzmic查分之旅吧！",
   "favicon": "img/Yukie.ico",
-  "url": "https://YukieBot.github.io",
+  "url": "https://YukieBot.top",
   "baseUrl": "/",
-  "organizationName": "YukieBot",
-  "projectName": "YukieBot.github.io",
-  "deploymentBranch": "gh-pages",
   "trailingSlash": false,
   "onBrokenLinks": "throw",
   "onBrokenMarkdownLinks": "warn",
@@ -52,6 +49,16 @@ export default {
           "label": "Start"
         },
         {
+          "href": "https://p.danieluu.top:39000/YukieBot/alias",
+          "label": "别名图鉴",
+          "position": "left"
+        },
+        {
+          "href": "https://p.danieluu.top:39000/YukieBot/bind",
+          "label": "云端存档",
+          "position": "left"
+        },
+        {
           "href": "https://github.com/YukieBot",
           "label": "GitHub",
           "position": "right"
@@ -72,6 +79,10 @@ export default {
             {
               "label": "使用说明",
               "to": "/docs/help"
+            },
+            {
+              "label": "网页工具站",
+              "href": "https://p.danieluu.top:39000/YukieBot/"
             }
           ]
         },
@@ -97,7 +108,11 @@ export default {
           "items": [
             {
               "label": "我们的频道",
-              "href": "https://pd.qq.com/s/dyvq3ldez"
+              "href": "https://pd.qq.com/s/az6p6nc5i"
+            },
+            {
+              "label": "Orzmic存档上传器下载",
+              "href": "https://danieluu.lanzoum.com/b00ctmycyf"
             },
             {
               "label": "OrzRc导出为csv工具",

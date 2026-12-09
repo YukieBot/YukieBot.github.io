@@ -16,7 +16,11 @@
   },
   "sidebar": "tutorialSidebar",
   "previous": {
-    "title": "推分小助手常见报错",
-    "permalink": "/docs/suggestwrong"
+    "title": "网页工具站",
+    "permalink": "/docs/webtools"
+  },
+  "next": {
+    "title": "推分小助手使用指南（已停止服务）",
+    "permalink": "/docs/（过去的章节）/suggesthelper"
   }
 }

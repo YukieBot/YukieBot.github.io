@@ -1,0 +1,26 @@
+{
+  "unversionedId": "（过去的章节）/suggestdiy",
+  "id": "（过去的章节）/suggestdiy",
+  "title": "推分小助手自定义指南（已停止服务）",
+  "description": "(by 黑糖＆乾狐离光)",
+  "source": "@site/docs/（过去的章节）/suggestdiy.md",
+  "sourceDirName": "（过去的章节）",
+  "slug": "/（过去的章节）/suggestdiy",
+  "permalink": "/docs/（过去的章节）/suggestdiy",
+  "draft": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "推分小助手使用指南（已停止服务）",
+    "permalink": "/docs/（过去的章节）/suggesthelper"
+  },
+  "next": {
+    "title": "推分小助手常见报错（历史资料）",
+    "permalink": "/docs/（过去的章节）/suggestwrong"
+  }
+}

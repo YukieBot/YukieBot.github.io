@@ -39,8 +39,32 @@ export default [
   },
   {
     path: '/docs',
-    component: ComponentCreator('/docs', '67f'),
+    component: ComponentCreator('/docs', 'b47'),
     routes: [
+      {
+        path: '/docs/（过去的章节）/suggestdiy',
+        component: ComponentCreator('/docs/（过去的章节）/suggestdiy', '778'),
+        exact: true,
+        sidebar: "tutorialSidebar"
+      },
+      {
+        path: '/docs/（过去的章节）/suggesthelper',
+        component: ComponentCreator('/docs/（过去的章节）/suggesthelper', 'a88'),
+        exact: true,
+        sidebar: "tutorialSidebar"
+      },
+      {
+        path: '/docs/（过去的章节）/suggestwrong',
+        component: ComponentCreator('/docs/（过去的章节）/suggestwrong', 'a17'),
+        exact: true,
+        sidebar: "tutorialSidebar"
+      },
+      {
+        path: '/docs/alias',
+        component: ComponentCreator('/docs/alias', '8fe'),
+        exact: true,
+        sidebar: "tutorialSidebar"
+      },
       {
         path: '/docs/copyright',
         component: ComponentCreator('/docs/copyright', 'dfc'),
@@ -60,20 +84,8 @@ export default [
         sidebar: "tutorialSidebar"
       },
       {
-        path: '/docs/suggestdiy',
-        component: ComponentCreator('/docs/suggestdiy', '0d9'),
-        exact: true,
-        sidebar: "tutorialSidebar"
-      },
-      {
-        path: '/docs/suggesthelper',
-        component: ComponentCreator('/docs/suggesthelper', '8fb'),
-        exact: true,
-        sidebar: "tutorialSidebar"
-      },
-      {
-        path: '/docs/suggestwrong',
-        component: ComponentCreator('/docs/suggestwrong', 'd5b'),
+        path: '/docs/webtools',
+        component: ComponentCreator('/docs/webtools', 'bce'),
         exact: true,
         sidebar: "tutorialSidebar"
       }

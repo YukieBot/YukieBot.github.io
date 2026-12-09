@@ -1,0 +1,26 @@
+{
+  "unversionedId": "（过去的章节）/suggesthelper",
+  "id": "（过去的章节）/suggesthelper",
+  "title": "推分小助手使用指南（已停止服务）",
+  "description": "(by 黑糖)",
+  "source": "@site/docs/（过去的章节）/suggesthelper.md",
+  "sourceDirName": "（过去的章节）",
+  "slug": "/（过去的章节）/suggesthelper",
+  "permalink": "/docs/（过去的章节）/suggesthelper",
+  "draft": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "📎版权说明",
+    "permalink": "/docs/copyright"
+  },
+  "next": {
+    "title": "推分小助手自定义指南（已停止服务）",
+    "permalink": "/docs/（过去的章节）/suggestdiy"
+  }
+}

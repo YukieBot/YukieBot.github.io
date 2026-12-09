@@ -2,7 +2,7 @@
   "unversionedId": "intro",
   "id": "intro",
   "title": "🌟欢迎来到雪绘的文档站",
-  "description": "雪绘多可爱呀",
+  "description": "你好！欢迎你来到这里。下面让我们花一点时间介绍一下由Orzmic查分组共同隆重推出的雪绘机器人！！",
   "source": "@site/docs/intro.md",
   "sourceDirName": ".",
   "slug": "/intro",
@@ -12,7 +12,10 @@
   "version": "current",
   "sidebarPosition": 1,
   "frontMatter": {
-    "sidebar_position": 1
+    "sidebar_position": 1,
+    "title": "🌟欢迎来到雪绘的文档站",
+    "sidebar_label": "欢迎来到雪绘的文档站",
+    "hide_title": true
   },
   "sidebar": "tutorialSidebar",
   "next": {

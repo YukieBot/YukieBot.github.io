@@ -42,12 +42,28 @@
       "plugin": "plugin---docusaurus-debug-635-429"
     }
   },
-  "/docs-67f": {
+  "/docs-b47": {
     "__comp": "__comp---theme-doc-page-1-be-9be",
     "__context": {
       "plugin": "plugin---docsb-40-7a7"
     },
     "versionMetadata": "versionMetadata---docs-935-398"
+  },
+  "/docs/（过去的章节）/suggestdiy-778": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-（过去的章节）-suggestdiy-4-ad-87f"
+  },
+  "/docs/（过去的章节）/suggesthelper-a88": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-（过去的章节）-suggesthelper-49-b-3c7"
+  },
+  "/docs/（过去的章节）/suggestwrong-a17": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-（过去的章节）-suggestwrong-7-e-2-568"
+  },
+  "/docs/alias-8fe": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---docs-aliase-2-c-51e"
   },
   "/docs/copyright-dfc": {
     "__comp": "__comp---theme-doc-item-178-a40",
@@ -61,17 +77,9 @@
     "__comp": "__comp---theme-doc-item-178-a40",
     "content": "content---docs-intro-0-e-3-be1"
   },
-  "/docs/suggestdiy-0d9": {
+  "/docs/webtools-bce": {
     "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-suggestdiye-4-f-8e3"
-  },
-  "/docs/suggesthelper-8fb": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-suggesthelperfaf-9b0"
-  },
-  "/docs/suggestwrong-d5b": {
-    "__comp": "__comp---theme-doc-item-178-a40",
-    "content": "content---docs-suggestwrong-96-e-7da"
+    "content": "content---docs-webtools-10-a-ff9"
   },
   "/-11b": {
     "__comp": "__comp---site-src-pages-index-jsc-4-f-f99",

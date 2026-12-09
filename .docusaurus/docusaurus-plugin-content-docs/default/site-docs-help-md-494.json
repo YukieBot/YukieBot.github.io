@@ -16,11 +16,11 @@
   },
   "sidebar": "tutorialSidebar",
   "previous": {
-    "title": "🌟欢迎来到雪绘的文档站",
+    "title": "欢迎来到雪绘的文档站",
     "permalink": "/docs/intro"
   },
   "next": {
-    "title": "推分小助手使用指南",
-    "permalink": "/docs/suggesthelper"
+    "title": "歌曲别名与投票",
+    "permalink": "/docs/alias"
   }
 }

@@ -1,0 +1,22 @@
+{
+  "unversionedId": "（过去的章节）/suggestwrong",
+  "id": "（过去的章节）/suggestwrong",
+  "title": "推分小助手常见报错（历史资料）",
+  "description": "Orzmic 更新 3.0 后，原推分小助手（/advise）与 /score 已下线，下面列出的报错只适用于旧版程序，本文档仅作历史资料保留。",
+  "source": "@site/docs/（过去的章节）/suggestwrong.md",
+  "sourceDirName": "（过去的章节）",
+  "slug": "/（过去的章节）/suggestwrong",
+  "permalink": "/docs/（过去的章节）/suggestwrong",
+  "draft": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "推分小助手自定义指南（已停止服务）",
+    "permalink": "/docs/（过去的章节）/suggestdiy"
+  }
+}

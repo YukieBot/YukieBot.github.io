@@ -11,16 +11,9 @@ const config = {
   favicon: 'img/Yukie.ico',
 
   // Set the production url of your site here
-  url: 'https://YukieBot.github.io',
+  url: 'https://YukieBot.top',
   // Set the /<baseUrl>/ pathname under which your site is served
-  // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
-
-  // GitHub pages deployment config.
-  // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'YukieBot', // Usually your GitHub org/user name.
-  projectName: 'YukieBot.github.io', // Usually your repo name.
-  deploymentBranch: 'gh-pages',
   trailingSlash: false,
 
   onBrokenLinks: 'throw',
@@ -73,6 +66,18 @@ const config = {
           },
 
           {
+            href: 'https://p.danieluu.top:39000/YukieBot/alias',
+            label: '别名图鉴',
+            position: 'left',
+          },
+
+          {
+            href: 'https://p.danieluu.top:39000/YukieBot/bind',
+            label: '云端存档',
+            position: 'left',
+          },
+
+          {
             href: 'https://github.com/YukieBot',
             label: 'GitHub',
             position: 'right',
@@ -92,6 +97,10 @@ const config = {
               {
                 label: '使用说明',
                 to: '/docs/help',
+              },
+              {
+                label: '网页工具站',
+                href: 'https://p.danieluu.top:39000/YukieBot/',
               },
               
             ],

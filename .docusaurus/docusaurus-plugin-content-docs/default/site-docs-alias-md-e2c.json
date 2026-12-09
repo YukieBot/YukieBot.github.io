@@ -1,0 +1,26 @@
+{
+  "unversionedId": "alias",
+  "id": "alias",
+  "title": "歌曲别名与投票",
+  "description": "/查曲 支持用别名搜歌。",
+  "source": "@site/docs/alias.md",
+  "sourceDirName": ".",
+  "slug": "/alias",
+  "permalink": "/docs/alias",
+  "draft": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "雪绘bot使用指南",
+    "permalink": "/docs/help"
+  },
+  "next": {
+    "title": "网页工具站",
+    "permalink": "/docs/webtools"
+  }
+}

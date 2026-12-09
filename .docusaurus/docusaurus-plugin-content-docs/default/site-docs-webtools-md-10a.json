@@ -1,0 +1,26 @@
+{
+  "unversionedId": "webtools",
+  "id": "webtools",
+  "title": "网页工具站",
+  "description": "除了 QQ 群里的指令，雪绘还提供了一套网页工具：",
+  "source": "@site/docs/webtools.md",
+  "sourceDirName": ".",
+  "slug": "/webtools",
+  "permalink": "/docs/webtools",
+  "draft": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "歌曲别名与投票",
+    "permalink": "/docs/alias"
+  },
+  "next": {
+    "title": "📎版权说明",
+    "permalink": "/docs/copyright"
+  }
+}

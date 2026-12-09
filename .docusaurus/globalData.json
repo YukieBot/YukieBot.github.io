@@ -11,6 +11,26 @@
           "mainDocId": "intro",
           "docs": [
             {
+              "id": "（过去的章节）/suggestdiy",
+              "path": "/docs/（过去的章节）/suggestdiy",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "（过去的章节）/suggesthelper",
+              "path": "/docs/（过去的章节）/suggesthelper",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "（过去的章节）/suggestwrong",
+              "path": "/docs/（过去的章节）/suggestwrong",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "alias",
+              "path": "/docs/alias",
+              "sidebar": "tutorialSidebar"
+            },
+            {
               "id": "copyright",
               "path": "/docs/copyright",
               "sidebar": "tutorialSidebar"
@@ -26,18 +46,8 @@
               "sidebar": "tutorialSidebar"
             },
             {
-              "id": "suggestdiy",
-              "path": "/docs/suggestdiy",
-              "sidebar": "tutorialSidebar"
-            },
-            {
-              "id": "suggesthelper",
-              "path": "/docs/suggesthelper",
-              "sidebar": "tutorialSidebar"
-            },
-            {
-              "id": "suggestwrong",
-              "path": "/docs/suggestwrong",
+              "id": "webtools",
+              "path": "/docs/webtools",
               "sidebar": "tutorialSidebar"
             }
           ],
@@ -46,7 +56,7 @@
             "tutorialSidebar": {
               "link": {
                 "path": "/docs/intro",
-                "label": "intro"
+                "label": "欢迎来到雪绘的文档站"
               }
             }
           }

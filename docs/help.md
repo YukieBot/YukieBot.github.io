@@ -8,7 +8,7 @@ import CopyPassword from '@site/src/components/CopyPassword';
 
 (by 黑糖＆户山兔兔)
 
-本指南最后更新于2026年12月6日
+本指南最后更新于2026年12月9日
 
 ## 关于Bot
 
@@ -27,11 +27,14 @@ QQ 认证雪绘机器人（**带有蓝色Bot头衔**）：需要 at 触发，无
 - **云端存档**：上传一次完整存档，之后 `/b30`、`/sp`、`/b100` 都直接读取云端数据，成绩最完整；
 - **游戏内二维码**：适合临时查分，只包含最近 30 条成绩，无法生成 `/b100`。
 
+网页工具站（别名图鉴 / 云端存档）的完整说明见[网页工具站](./webtools.md)。
+
 ### 方式一：云端存档（推荐）
 
 :::tip 下载存档上传器
 
-- 下载地址：[https://danieluu.lanzoum.com/b00ctmycyf](https://danieluu.lanzoum.com/b00ctmycyf)
+- 网页版（推荐，免安装）：[打开云端存档工具](https://p.danieluu.top:39000/YukieBot/bind)
+- 下载地址：[Android 存档管理器 APK](https://danieluu.lanzoum.com/b00ctmycyf)
 - 密码：<CopyPassword password="1ud4" />
 
 :::
@@ -78,6 +81,10 @@ QQ 认证雪绘机器人（**带有蓝色Bot头衔**）：需要 at 触发，无
 | `/hist -last`、`/hist -l`、`/hist -1` | 重新生成自己最新一条记录 |
 | `/hist -h 记录ID` | 隐藏自己的一条记录 |
 | `/查曲 关键词` | 按歌名/别称搜歌 |
+| `/alias 关键词/RC` | 查看某首歌的全部别名 |
+| `/alias add RC 别名` | 提交新别名（需审核） |
+| `/alias vote 编号` | 给待审别名投票 |
+| `/alias votes` | 查看待审别名列表 |
 | `/songinfo 编号` | 查看曲目详细信息 |
 | `/info` | 玩家信息卡片 |
 | `/survival` | 生存模式数据图 |
@@ -88,7 +95,9 @@ QQ 认证雪绘机器人（**带有蓝色Bot头衔**）：需要 at 触发，无
 | `/work`、`/edge` | 打工 / edge 数据图 |
 | `/help`、`/帮助` | 帮助图片 |
 
-未绑定的用户使用大部分查分指令前，需要先发送 `/bind QQ号` 完成绑定。`/whoim`、`/help`、`/songinfo`、`/查曲`、`/top100` 无需绑定；`/b30`、`/sp` 带二维码数据时也无需绑定。
+未绑定的用户使用大部分查分指令前，需要先发送 `/bind QQ号` 完成绑定。`/whoim`、`/help`、`/songinfo`、`/查曲`、`/alias`、`/top100` 无需绑定；`/b30`、`/sp` 带二维码数据时也无需绑定。
+
+`/alias add`、`/alias vote` 在群内使用你的 QQ 身份，不需要额外绑定；网页别名图鉴需要先 `/b30 bind` 登录。
 
 ## 其他功能
 
@@ -98,10 +107,28 @@ QQ 认证雪绘机器人（**带有蓝色Bot头衔**）：需要 at 触发，无
 
 - 只命中一首歌时，直接生成该曲目的信息图；
 - 命中多首时返回文字列表，并在末尾提示 `请使用@雪绘bot /songinfo 编号 确认`；
+- 别名命中时，结果曲名后会标注「（别名命中）」；
 - `/查曲 chap 章节关键词` 可以按章节搜索；
 - 也可以直接发送 `<关键词>是什么歌`。
 
 使用 `/songinfo 编号` 获取曲目详细信息。
+
+### /alias 歌曲别名
+
+```
+/alias 歌名或RC
+/alias add 1 新别名
+/alias vote 12
+/alias votes
+```
+
+- `/alias <关键词/RC>`：查看某首歌的全部别名和待审条目；
+- `/alias add <RC> <别名>`：提交新别名，进入待审；
+- `/alias vote <编号>`：给待审别名投票，同一 QQ 只能投一次；
+- `/alias votes`：查看当前待审列表；
+- 网页版别名图鉴：[打开别名图鉴](https://p.danieluu.top:39000/YukieBot/alias)（需要先 `/b30 bind`）。
+
+详细规则见[歌曲别名与投票](./alias.md)。
 
 ### /info 账号个人信息
 

@@ -29,3 +29,19 @@
   --ifm-background-color: #f0f0f0;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
 }
+
+/* 所有文档页共用一张半透明底图：保持比例、不平铺、垫在文字下方 */
+.theme-doc-markdown {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.82)),
+    url('/img/char_13_0.png');
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: 100% 100%, 100% auto;
+}
+
+html[data-theme='dark'] .theme-doc-markdown {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.82), rgba(0, 0, 0, 0.82)),
+    url('/img/char_13_0.png');
+}

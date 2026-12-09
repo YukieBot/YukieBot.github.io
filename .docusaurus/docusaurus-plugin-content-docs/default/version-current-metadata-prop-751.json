@@ -11,7 +11,7 @@
     "tutorialSidebar": [
       {
         "type": "link",
-        "label": "🌟欢迎来到雪绘的文档站",
+        "label": "欢迎来到雪绘的文档站",
         "href": "/docs/intro",
         "docId": "intro"
       },
@@ -23,31 +23,75 @@
       },
       {
         "type": "link",
-        "label": "推分小助手使用指南",
-        "href": "/docs/suggesthelper",
-        "docId": "suggesthelper"
+        "label": "歌曲别名与投票",
+        "href": "/docs/alias",
+        "docId": "alias"
       },
       {
         "type": "link",
-        "label": "推分小助手自定义指南",
-        "href": "/docs/suggestdiy",
-        "docId": "suggestdiy"
-      },
-      {
-        "type": "link",
-        "label": "推分小助手常见报错",
-        "href": "/docs/suggestwrong",
-        "docId": "suggestwrong"
+        "label": "网页工具站",
+        "href": "/docs/webtools",
+        "docId": "webtools"
       },
       {
         "type": "link",
         "label": "📎版权说明",
         "href": "/docs/copyright",
         "docId": "copyright"
+      },
+      {
+        "type": "category",
+        "label": "（过去的章节）",
+        "collapsible": true,
+        "collapsed": true,
+        "items": [
+          {
+            "type": "link",
+            "label": "推分小助手使用指南（已停止服务）",
+            "href": "/docs/（过去的章节）/suggesthelper",
+            "docId": "（过去的章节）/suggesthelper"
+          },
+          {
+            "type": "link",
+            "label": "推分小助手自定义指南（已停止服务）",
+            "href": "/docs/（过去的章节）/suggestdiy",
+            "docId": "（过去的章节）/suggestdiy"
+          },
+          {
+            "type": "link",
+            "label": "推分小助手常见报错（历史资料）",
+            "href": "/docs/（过去的章节）/suggestwrong",
+            "docId": "（过去的章节）/suggestwrong"
+          }
+        ]
       }
     ]
   },
   "docs": {
+    "（过去的章节）/suggestdiy": {
+      "id": "（过去的章节）/suggestdiy",
+      "title": "推分小助手自定义指南（已停止服务）",
+      "description": "(by 黑糖＆乾狐离光)",
+      "sidebar": "tutorialSidebar"
+    },
+    "（过去的章节）/suggesthelper": {
+      "id": "（过去的章节）/suggesthelper",
+      "title": "推分小助手使用指南（已停止服务）",
+      "description": "(by 黑糖)",
+      "sidebar": "tutorialSidebar"
+    },
+    "（过去的章节）/suggestwrong": {
+      "id": "（过去的章节）/suggestwrong",
+      "title": "推分小助手常见报错（历史资料）",
+      "description": "Orzmic 更新 3.0 后，原推分小助手（/advise）与 /score 已下线，下面列出的报错只适用于旧版程序，本文档仅作历史资料保留。",
+      "sidebar": "tutorialSidebar"
+    },
+    "alias": {
+      "id": "alias",
+      "title": "歌曲别名与投票",
+      "description": "/查曲 支持用别名搜歌。",
+      "sidebar": "tutorialSidebar"
+    },
     "copyright": {
       "id": "copyright",
       "title": "📎版权说明",
@@ -63,25 +107,13 @@
     "intro": {
       "id": "intro",
       "title": "🌟欢迎来到雪绘的文档站",
-      "description": "雪绘多可爱呀",
+      "description": "你好！欢迎你来到这里。下面让我们花一点时间介绍一下由Orzmic查分组共同隆重推出的雪绘机器人！！",
       "sidebar": "tutorialSidebar"
     },
-    "suggestdiy": {
-      "id": "suggestdiy",
-      "title": "推分小助手自定义指南",
-      "description": "(by 黑糖＆乾狐离光)",
-      "sidebar": "tutorialSidebar"
-    },
-    "suggesthelper": {
-      "id": "suggesthelper",
-      "title": "推分小助手使用指南",
-      "description": "(by 黑糖)",
-      "sidebar": "tutorialSidebar"
-    },
-    "suggestwrong": {
-      "id": "suggestwrong",
-      "title": "推分小助手常见报错",
-      "description": "Orzmic更新3.0后旧算法不再适用于新版，等待适配（c∞ming s∞n）",
+    "webtools": {
+      "id": "webtools",
+      "title": "网页工具站",
+      "description": "除了 QQ 群里的指令，雪绘还提供了一套网页工具：",
       "sidebar": "tutorialSidebar"
     }
   }
